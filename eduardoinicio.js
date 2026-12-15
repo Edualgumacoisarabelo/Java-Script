@@ -225,7 +225,7 @@ else {
 console.log("\n\n")
 console.log("Décima Questão")
 
-let hora1 = 7 
+let hora1 = 7
 if (hora1 >= 8 && hora1 < 17) {
     console.log("Biblioteca aberta")
 }

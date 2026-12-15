@@ -10,8 +10,8 @@ console.log(anoNascimento);
 console.log(anoAtual);
 
 function Verificaridade(anoNascimento, anoAtual) {
-    const idade = calcularIdade(anoNascimento,anoAtual);
-    if (idade>= 18)
+    const idade = calcularIdade(anoNascimento, anoAtual);
+    if (idade >= 18)
         console.log(idade + "- Maior de idade");
     else
         console.log(idade + "- Menor de idade.");

@@ -3,7 +3,7 @@ function somar(num1, num2) {
     if (verificarTipo(num1, num2)) {
         verificarTipo(num1, num2);
     }
-     return num1 + num2;
+    return num1 + num2;
 }
 
 function verificarTipo(numero1, numero2) {
